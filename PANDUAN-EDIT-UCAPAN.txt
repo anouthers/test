@@ -1,0 +1,60 @@
+POHON NATAL NEON – PANDUAN MENGUBAH UCAPAN
+==========================================
+
+Paket ini memiliki DUA tampilan pohon Natal dalam satu halaman. Buka index.html, lalu klik
+"Tampilan 1" atau "Tampilan 2" di bagian atas tengah layar untuk mengganti tampilan.
+Bilah pilihan akan memudar setelah beberapa detik; gerakkan kursor atau sentuh tepi atas
+layar untuk menampilkannya kembali.
+
+Untuk langsung mengirim salah satu tampilan kepada penerima, tambahkan #2 di akhir alamat,
+contoh: .../cay-thong-neon/#2
+
+MENGUBAH TEKS UCAPAN (cukup di satu tempat; kedua tampilan akan ikut berubah):
+
+1. Ekstrak file .zip yang telah diunduh (klik kanan > Extract All / Ekstrak Semua).
+
+2. Di folder hasil ekstraksi, klik kanan file noi-dung.js, lalu pilih
+   Open with (Buka dengan) > Notepad.
+
+3. Ubah hanya teks yang berada DI ANTARA DUA TANDA KUTIP. Contoh, untuk mengganti penerima:
+       guiToi: "UNTUK: orang tersayang",
+   ubah menjadi:
+       guiToi: "UNTUK: nama penerima",
+
+   Perhatikan:
+   - Jangan hapus tanda kutip " maupun koma , di akhir baris.
+   - Jangan menambahkan tanda kutip " di dalam kalimat.
+   - Untuk menambahkan baris ucapan, salin format salah satu baris yang sudah ada,
+     termasuk koma di akhir baris.
+
+4. Tekan Ctrl + S untuk menyimpan, lalu tutup Notepad.
+
+5. Klik dua kali index.html untuk membukanya di browser dan melihat hasilnya.
+   Jika halaman kosong atau teks tidak berubah, mungkin tanda kutip atau koma terhapus.
+   Buka kembali noi-dung.js dan periksa penulisannya.
+
+6. Untuk memberikan hadiah, kompres seluruh folder menjadi file .zip dan kirim kepada penerima.
+   Beri tahu penerima untuk membuka file index.html.
+
+PENTING UNTUK IPHONE:
+iPhone tidak dapat menjalankan file HTML yang dibuka secara langsung dari aplikasi File,
+pesan, atau lampiran; halaman mungkin hanya menampilkan teks dengan latar putih/hitam.
+Pengguna iPhone perlu menerima TAUTAN (https://...) dan membukanya melalui Safari.
+Untuk mengirim hadiah kepada pengguna iPhone, unggah folder ini ke situs web (misalnya
+GitHub Pages), lalu kirimkan tautannya, bukan file zip.
+Jangan mengirim file secara terpisah. Keempat file (index.html, kieu-1.html, kieu-2.html,
+dan noi-dung.js) harus berada dalam satu folder yang sama.
+
+MENAMBAHKAN MUSIK LATAR (opsional):
+1. Salin file musik .mp3 ke folder yang sama dengan index.html.
+2. Buka noi-dung.js, cari baris nhac: "musik-natal-instrumental.wav", lalu ganti dengan
+   nama file musik Anda yang tepat (contoh: nhac: "lagu-saya.mp3").
+   Jika tidak ingin menggantinya, biarkan nama file yang sudah tercantum.
+3. Simpan dengan Ctrl + S, lalu buka kembali index.html. Klik halaman satu kali agar musik
+   dapat diputar.
+
+Catatan: Windows biasanya menyembunyikan ekstensi .mp3. Untuk menampilkannya, buka File
+Explorer, pilih tab View (Tampilan), pilih Show (Tampilkan), lalu centang File name extensions
+(Ekstensi nama file). Jika file musik tidak ditemukan, tombol musik akan disembunyikan.
+
+Tips: klik kotak hadiah di bawah pohon untuk menampilkan ucapan acak.
